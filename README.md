@@ -109,3 +109,7 @@ Feel free to fork the repository and submit a pull request.
 ## 🌍 Vision
 
 The goal of **Prakriti Sathi** is to build a digital companion that inspires people to protect nature and adopt sustainable habits in everyday life.
+
+## Live Demo
+
+https://prakritisathi.netlify.app/
